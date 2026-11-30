@@ -1,1 +1,1 @@
-# Latent-World-Model-Foresight
+# Coarse Intent, Fine Physics
